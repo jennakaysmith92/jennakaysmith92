@@ -1,20 +1,53 @@
-# Hi, I'm Jenna 👋
+<div align="center">
 
-I learn by needing it. At Jasper, I couldn't wait on the data team, so I taught myself SQL and built my own usage dashboards, and the team later turned that work into customer-facing dashboards in the product. I was building automations in Make before AI tools existed. Now I build with AI the same way: hands-on, fast, and focused on what a team actually needs.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=header&text=Hi%2C%20I'm%20Jenna%20%E2%9C%A8&fontSize=48&fontColor=ffffff&color=0:FF2EC4,50:9D4EDD,100:00F0FF" alt="Hi, I'm Jenna" />
 
-**What I've done** 🪄
-- Built 90+ workflows for 45+ clients across finance, sales, HR, legal, IT, and operations
-- Returned 360+ hours per week for one enterprise client across 7+ departments, with 90% adoption
-- Built AI agents with Claude, OpenAI, and Gemini, connected to real business systems through MCP servers
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF2EC4&center=true&vCenter=true&width=600&lines=I+build+AI+agents+%2B+automations+%F0%9F%A4%96;Life+motto%3A+add+neon+and+glitter+%E2%9C%A8;Currently+leveling+a+druid...+forever+%F0%9F%8C%BF" alt="Typing intro" />
 
-**What I work with** 🤓
-- **AI:** Claude, Claude Code, OpenAI, Gemini, MCP servers, prompt engineering
-- **Automation:** Make.com, Zapier, REST APIs, ClickUp
-- **Data:** SQL, Mode Analytics, Excel, Google Sheets (Apps Script)
+</div>
 
-**Projects** 🔨
-- [Clover Inventory Sync](https://github.com/YOUR-USERNAME/YOUR-REPO-NAME): an Excel → Clover POS sync that ended a manual, money-losing price update process for a small business
+## 🔮 About me
 
-**What I'm looking for:** remote roles in AI operations, enablement, and automation, where I get to build for internal teams.
+I learn by needing it. At Jasper, I couldn't wait on the data team, so I taught myself SQL and built my own usage dashboards. I was building automations in Make before AI tools existed. Now I build with AI the same way: hands-on, fast, and focused on what a team actually needs. ✨
 
-📫 [LinkedIn](https://linkedin.com/in/jennakaysmith)
+## 🏆 Achievements unlocked
+
+- 🛠️ Built **90+ workflows** for **45+ clients** across finance, sales, HR, legal, IT, and operations
+- ⏳ Returned **360+ hours per week** for one enterprise client across 7+ departments, with **90% adoption**
+- 🤖 Built AI agents with Claude, OpenAI, and Gemini, connected to real business systems through MCP servers
+
+## 🧰 My loadout
+
+![Claude](https://img.shields.io/badge/Claude-FF2EC4?style=for-the-badge&logo=anthropic&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-FF2EC4?style=for-the-badge&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-9D4EDD?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-9D4EDD?style=for-the-badge&logo=googlegemini&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP_Servers-9D4EDD?style=for-the-badge)
+![Make](https://img.shields.io/badge/Make.com-00F0FF?style=for-the-badge&logo=make&logoColor=black)
+![Zapier](https://img.shields.io/badge/Zapier-00F0FF?style=for-the-badge&logo=zapier&logoColor=black)
+![ClickUp](https://img.shields.io/badge/ClickUp-00F0FF?style=for-the-badge&logo=clickup&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-39FF14?style=for-the-badge&logoColor=black)
+![Google Sheets](https://img.shields.io/badge/Apps_Script-39FF14?style=for-the-badge&logo=googleappsscript&logoColor=black)
+
+## 🚀 Quests completed
+
+- 🛒 [Clover Inventory Sync](https://github.com/YOUR-USERNAME/YOUR-REPO-NAME): an Excel → Clover POS sync that ended a manual, money-losing price update process for a small business
+
+## 🎮 When I'm not building
+
+- 🌿 **Gamer:** currently leveling a druid in World of Warcraft... forever
+- 🔭 **Amateur astrophotographer:** I'll happily stay up all night chasing a clear sky
+- 🎤 **Karaoke:** hand me a microphone and I'll sing all night
+- ✨ **Life motto:** let's add some neon color and glitter
+
+## 💼 What I'm looking for
+
+Remote roles in AI operations, enablement, and automation, where I get to build for internal teams.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/Let's_connect-FF2EC4?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jennakaysmith)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:00F0FF,50:9D4EDD,100:FF2EC4" alt="" />
+
+</div>
