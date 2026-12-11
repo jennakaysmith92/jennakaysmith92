@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=header&text=Hi%2C%20I'm%20Jenna%20%E2%9C%A8&fontSize=48&fontColor=ffffff&color=0:FF2EC4,50:9D4EDD,100:00F0FF" alt="Hi, I'm Jenna" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=header&text=Hi%2C%20I'm%20Jenna%20%E2%9C%A8&fontSize=48&fontColor=ffffff&color=0:CCFF00,100:FF2E93" alt="Hi, I'm Jenna" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF2EC4&center=true&vCenter=true&width=600&lines=I+build+AI+agents+%2B+automations+%F0%9F%A4%96;Life+motto%3A+add+neon+and+glitter+%E2%9C%A8;Currently+leveling+a+druid...+forever+%F0%9F%8C%BF" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF2E93&center=true&vCenter=true&width=700&lines=I+build+AI+agents+%2B+automations+%F0%9F%A4%96;Let%27s+add+some+NEON+COLOR+%26+Sparkles+%E2%9C%A8;Currently+leveling+a+druid...+forever+%F0%9F%8C%BF" alt="Typing intro" />
 
 </div>
 
@@ -18,16 +18,16 @@ I learn by needing it. At Jasper, I couldn't wait on the data team, so I taught 
 
 ## 🧰 My loadout
 
-![Claude](https://img.shields.io/badge/Claude-FF2EC4?style=for-the-badge&logo=anthropic&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-FF2EC4?style=for-the-badge&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-9D4EDD?style=for-the-badge&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-9D4EDD?style=for-the-badge&logo=googlegemini&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP_Servers-9D4EDD?style=for-the-badge)
-![Make](https://img.shields.io/badge/Make.com-00F0FF?style=for-the-badge&logo=make&logoColor=black)
-![Zapier](https://img.shields.io/badge/Zapier-00F0FF?style=for-the-badge&logo=zapier&logoColor=black)
-![ClickUp](https://img.shields.io/badge/ClickUp-00F0FF?style=for-the-badge&logo=clickup&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-39FF14?style=for-the-badge&logoColor=black)
-![Google Sheets](https://img.shields.io/badge/Apps_Script-39FF14?style=for-the-badge&logo=googleappsscript&logoColor=black)
+![Claude](https://img.shields.io/badge/Claude-FF2E93?style=for-the-badge&logo=anthropic&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-FF2E93?style=for-the-badge&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-FF2E93?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-FF2E93?style=for-the-badge&logo=googlegemini&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP_Servers-FF2E93?style=for-the-badge&logoColor=white)
+![Make](https://img.shields.io/badge/Make.com-CCFF00?style=for-the-badge&logo=make&logoColor=black)
+![Zapier](https://img.shields.io/badge/Zapier-CCFF00?style=for-the-badge&logo=zapier&logoColor=black)
+![ClickUp](https://img.shields.io/badge/ClickUp-CCFF00?style=for-the-badge&logo=clickup&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-CCFF00?style=for-the-badge&logoColor=black)
+![Apps Script](https://img.shields.io/badge/Apps_Script-CCFF00?style=for-the-badge&logo=googleappsscript&logoColor=black)
 
 ## 🚀 Quests completed
 
@@ -35,10 +35,14 @@ I learn by needing it. At Jasper, I couldn't wait on the data team, so I taught 
 
 ## 🎮 When I'm not building
 
+<img src="Life_Motto.png" alt="Let's add some NEON COLOR & Sparkles!" width="260" align="right" />
+
 - 🌿 **Gamer:** currently leveling a druid in World of Warcraft... forever
 - 🔭 **Amateur astrophotographer:** I'll happily stay up all night chasing a clear sky
 - 🎤 **Karaoke:** hand me a microphone and I'll sing all night
-- ✨ **Life motto:** let's add some neon color and glitter
+- ✨ **Life motto:** Let's add some NEON COLOR & Sparkles!
+
+<br clear="right" />
 
 ## 💼 What I'm looking for
 
@@ -46,8 +50,8 @@ Remote roles in AI operations, enablement, and automation, where I get to build 
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/Let's_connect-FF2EC4?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jennakaysmith)
+[![LinkedIn](https://img.shields.io/badge/Let's_connect-FF2E93?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jennakaysmith)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:00F0FF,50:9D4EDD,100:FF2EC4" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:FF2E93,100:CCFF00" alt="" />
 
 </div>
