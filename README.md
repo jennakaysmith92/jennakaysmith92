@@ -31,7 +31,7 @@ I learn by needing it. At Jasper, I couldn't wait on the data team, so I taught 
 
 ## 🚀 Quests completed
 
-- 🛒 [Clover Inventory Sync](https://github.com/YOUR-USERNAME/YOUR-REPO-NAME): an Excel → Clover POS sync that ended a manual, money-losing price update process for a small business
+- 🛒 [Clover Inventory Sync](https://github.com/savvy-sparks/excel-clover-sync): an Excel → Clover POS sync that ended a manual, money-losing price update process for a small business
 
 ## 🎮 When I'm not building
 
