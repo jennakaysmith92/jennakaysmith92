@@ -6,7 +6,7 @@
 
 </div>
 
-## 🔮 About me
+## 🔮 About Me
 
 I learn by needing it. At Jasper, I couldn't wait on the data team, so I taught myself SQL and built my own usage dashboards. I was building automations in Make before AI tools existed. Now I build with AI the same way: hands-on, fast, and focused on what a team actually needs. ✨
 
@@ -34,18 +34,18 @@ I learn by needing it. At Jasper, I couldn't wait on the data team, so I taught 
 - 🛒 [Clover Inventory Sync](https://github.com/savvy-sparks/excel-clover-sync) - an Excel → Clover POS sync that ended a manual, money-losing price update process for a small business
 - 👋 [Wait For Me](https://github.com/savvy-sparks/wait-for-me) - a WoW addon (Lua) that syncs quest data between players and turns the gap into a catch-up list
 
-## 🎮 When I'm not building
+## 🎮 When I'm Not Building
 
 <img src="Life_Motto.png" alt="Let's add some NEON COLOR & Sparkles!" width="260" align="right" />
 
-- 🌿 **Gamer:** currently leveling a druid in World of Warcraft... forever
+- 🌿 **Gamer:** currently leveling a druid in World of Warcraft Forever
 - 🔭 **Amateur astrophotographer:** I'll happily stay up all night chasing a clear sky
 - 🎤 **Karaoke:** hand me a microphone and I'll sing all night
 - ✨ **Life motto:** Let's add some NEON COLOR & Sparkles!
 
 <br clear="right" />
 
-## 💼 What I'm looking for
+## 💼 What I'm Looking For
 
 Remote roles in AI operations, enablement, and automation, where I get to build for internal teams.
 
