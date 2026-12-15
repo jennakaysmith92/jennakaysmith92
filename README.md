@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=header&text=Hi%2C%20I'm%20Jenna%20%E2%9C%A8&fontSize=48&fontColor=ffffff&color=0:CCFF00,100:FF2E93" alt="Hi, I'm Jenna" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF2E93&center=true&vCenter=true&width=700&lines=I+build+AI+agents+%2B+automations+%F0%9F%A4%96;Let%27s+add+some+NEON+COLOR+%26+Sparkles+%E2%9C%A8;Currently+leveling+a+druid...+forever+%F0%9F%8C%BF" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF2E93&center=true&vCenter=true&width=700&lines=I+build+AI+agents+%2B+automations+%F0%9F%A4%96;Let%27s+add+some+NEON+COLOR+%26+Sparkles+%E2%9C%A8;Currently+leveling+a+druid+in+WoW+forever+%F0%9F%8C%BF" alt="Typing intro" />
 
 </div>
 
@@ -36,10 +36,8 @@ I learn by needing it. At Jasper, I couldn't wait on the data team, so I taught 
 
 ## 🎮 When I'm Not Building
 
-<img src="Life_Motto.png" alt="Let's add some NEON COLOR & Sparkles!" width="260" align="right" />
-
 - 🌿 **Gamer:** currently leveling a druid in World of Warcraft Forever
-- 🔭 **Amateur astrophotographer:** I'll happily stay up all night chasing a clear sky
+- 🔭 **Amateur astrophotographer:** I love capturing nebulae
 - 🎤 **Karaoke:** hand me a microphone and I'll sing all night
 - ✨ **Life motto:** Let's add some NEON COLOR & Sparkles!
 
