@@ -15,6 +15,9 @@ I learn by needing it. At Jasper, I couldn't wait on the data team, so I taught 
 - 🛠️ Built **90+ workflows** for **45+ clients** across finance, sales, HR, legal, IT, and operations
 - ⏳ Returned **360+ hours per week** for one enterprise client across 7+ departments, with **90% adoption**
 - 🤖 Built AI agents with Claude, OpenAI, and Gemini, connected to real business systems through MCP servers
+- 🪎 Drove **178% NRR** partnering with sales on **retention** and **expansion**
+- 🧠 **Taught myself SQL** to query customer usage data in order to build reporting for the **customer journey**
+- 🏆 Recipient of a **Core Value** award @ ClickUp
 
 ## 🧰 My Loadout
 
@@ -40,8 +43,6 @@ I learn by needing it. At Jasper, I couldn't wait on the data team, so I taught 
 - 🔭 **Amateur astrophotographer:** I love capturing nebulae
 - 🎤 **Karaoke:** hand me a microphone and I'll sing all night
 - ✨ **Life motto:** Let's add some NEON COLOR & Sparkles!
-
-<br clear="right" />
 
 ## 💼 What I'm Looking For
 
