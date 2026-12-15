@@ -32,7 +32,7 @@ I learn by needing it. At Jasper, I couldn't wait on the data team, so I taught 
 ## 🚀 Quests Completed
 
 - 🛒 [Clover Inventory Sync](https://github.com/savvy-sparks/excel-clover-sync) - an Excel → Clover POS sync that ended a manual, money-losing price update process for a small business
-- 👋 [Wait For Me](https://github.com/savvy-sparks/wait-for-me) - a WoW addon (Lua) that syncs quest data between players and turns the gap into a catch-up list
+- 👋 [Wait For Me](https://github.com/savvy-sparks/waitforme) - a WoW addon (Lua) that syncs quest data between players and turns the gap into a catch-up list
 
 ## 🎮 When I'm Not Building
 
